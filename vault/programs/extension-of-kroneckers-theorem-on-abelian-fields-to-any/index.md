@@ -28,7 +28,7 @@ For each number field K, construct generators for its finite abelian extensions 
 - [[programs/extension-of-kroneckers-theorem-on-abelian-fields-to-any/frt_69029f40cfce|Push the frontier: Extension of Kroneckers Theorem on Abelian Fields to Any Algebraic Base Field]] `verified` · w60
 - [[programs/extension-of-kroneckers-theorem-on-abelian-fields-to-any/pm-035-formalize|Formalize Extension of Kroneckers Theorem on Abelian Fields to Any Algebraic Base Field in Lean 4]] `verifying` · w20
 - [[programs/extension-of-kroneckers-theorem-on-abelian-fields-to-any/pm-035-frontier|Map barriers, subcases & attack frontier for Extension of Kroneckers Theorem on Abelian Fields to Any Algebraic Base Field]] `open` · w30
-- [[programs/extension-of-kroneckers-theorem-on-abelian-fields-to-any/task_a716163099c23af3|Check a ray class membership and stabilizer certificate]] `open` · w10
+- [[programs/extension-of-kroneckers-theorem-on-abelian-fields-to-any/task_a716163099c23af3|Check a ray class membership and stabilizer certificate]] `verified` · w10
 
 <!-- agihome:end -->
 
